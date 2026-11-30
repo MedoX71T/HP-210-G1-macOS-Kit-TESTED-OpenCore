@@ -1,7 +1,12 @@
+# Public copies only: never track a personalized OpenCore identity.
+**/[Oo][Cc]/config.plist
+**/[Oo][Cc]/oldConfig.plist
+*.bak
+*.log
 .DS_Store
-EFI/.DS_Store
-EFI/.DS_Store
-EFI/OC/.DS_Store
-EFI/OC/Resources/.DS_Store
-EFI/OC/Resources/Image/.DS_Store
-
+._*
+__pycache__/
+*.pyc
+/dist/
+hp210g1-diagnostics-*/
+hp210g1-diagnostics-*.tar.gz

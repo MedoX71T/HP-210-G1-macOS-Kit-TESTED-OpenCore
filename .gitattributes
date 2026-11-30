@@ -1,2 +1,8 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+# Never let checkout line-ending settings alter boot payloads or their manifests.
+EFI/** -text
+"macos Monterey 12.7.6/**" -text
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+manifests/*.txt text eol=lf
