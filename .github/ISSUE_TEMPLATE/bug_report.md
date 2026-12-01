@@ -1,38 +1,20 @@
 ---
-name: Bug report
-about: Create a report to help us fix a problem
-title: '[BUG] '
+name: Hardware or boot report
+about: Report a result on an identified laptop, OS build and EFI revision
 labels: bug
-assignees: ''
 ---
 
-**Describe the bug**
-A clear and concise description of what the bug is.
+**What happened, and what did you expect?**
 
-**EFI & config**
-- EFI zip attached? (required): [ ]
-- `config.plist` copy included? (required): [ ]
+**Hardware / software**
+- Laptop model, CPU/iGPU, Wi-Fi card:
+- macOS version and build (`sw_vers`):
+- EFI commit or package checksum:
+- Boot path: test USB / internal / unknown
+- Patch state and versions, if known:
 
-**Logs & diagnostics**
-Include the following if possible (run `scripts/collect-diagnostics.sh` to auto-collect):
-- `BootLog.txt` or verbose boot output
-- `/var/log/system.log` excerpt around the crash
-- IORegistry dump (`IORegistryExplorer`) or `AppleIntelInfo` output
-- Attach the generated diagnostics archive (recommended)
+**Smallest repeatable check:**
 
-**Hardware**
-- Model: HP 210 G1
-- CPU: 
-- macOS version (e.g., Monterey 12.7.6 / Sonoma 14.8):
+**Result:** works / partial / fails / not tested
 
-**Reproduction steps**
-Steps to reproduce the behavior:
-1. 
-2. 
-3. 
-
-**Expected behavior**
-A clear and concise description of what you expected to happen.
-
-**Additional context**
-Add any other context about the problem here, including screenshots.
+Optional: a single redacted error or screenshot crop. **Do not upload your EFI, full config, IORegistry, logs, serial numbers, UUID, MLB, ROM, SSID or account details.**
