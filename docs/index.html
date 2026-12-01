@@ -1,42 +1,72 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-light="dawn">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HP 210 G1 Hackintosh: Ventura 13.7.8 EFI by MedoX71T</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>macOS Ventura on my HP 210 G1 · MedoX71T</title>
   <meta name="author" content="MedoX71T">
-  <meta name="description" content="MedoX71T’s HP 210 G1 running macOS Ventura 13.7.8 with OpenCore 1.0.8. See the original desktop screenshot, hardware record and USB test guide.">
+  <meta name="description" content="My HP 210 G1 Hackintosh running Ventura 13.7.8 with OpenCore 1.0.8. The original desktop screenshot, Haswell hardware, patches and USB setup.">
+  <meta name="theme-color" content="#101220">
   <link rel="canonical" href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore">
-  <meta property="og:type" content="website"><meta property="og:title" content="HP 210 G1 · OpenCore Field Notes by MedoX71T">
-  <meta property="og:description" content="One HP 210 G1 running Ventura 13.7.8: the EFI, the original desktop screenshot and a USB-first setup guide.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ventura on my HP 210 G1 · MedoX71T">
+  <meta property="og:description" content="My original Ventura desktop, the hardware behind it, and the EFI I use on this HP notebook.">
   <meta property="og:image" content="https://raw.githubusercontent.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/main/docs/assets/social-preview.png">
-  <meta property="og:image:alt" content="MedoX71T’s HP 210 G1 OpenCore Field Notes cover for Ventura 13.7.8"><meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/field-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/field-notes.css">
-  <link rel="alternate" type="application/json" href="compatibility.json" title="Compatibility record">
+  <meta property="og:image:alt" content="MedoX71T’s HP 210 G1 project, with a cobalt and rose horizon">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/field-mark.svg">
+  <link rel="preload" href="assets/fonts/allerta-stencil-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/field-notes.css">
+  <link rel="alternate" type="application/json" href="compatibility.json" title="Hardware and compatibility record">
+  <script defer src="assets/backdrop.js"></script>
 </head>
 <body>
-  <a href="#main" class="skip">Skip to field notes</a>
-  <div class="page">
-    <header><a class="signature" href="#main"><img width="32" height="32" alt="" src="assets/field-mark.svg">OpenCore Field Notes</a><nav aria-label="Field notes"><a href="#desktop">Desktop</a><a href="#status">Compatibility</a><a href="#usb">USB test</a><a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore">GitHub <span aria-hidden="true">↗</span></a></nav></header>
-    <main id="main">
-      <section class="intro" aria-labelledby="title">
-        <div><p class="label"><span class="mark"></span> A personal project by MedoX71T</p>
-          <h1 id="title">OpenCore on my <br><em>HP 210 G1.</em></h1>
-          <p class="lead">I run patched <strong>macOS Ventura 13.7.8</strong> on this 11.6-inch Haswell notebook. Here’s my desktop and the EFI configuration behind it.</p>
-          <a class="button" href="#desktop">See the full desktop <span aria-hidden="true">↓</span></a>
+  <a class="skip" href="#main">Skip to the desktop</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="signature" href="https://github.com/MedoX71T" aria-label="MedoX71T on GitHub"><img src="assets/field-mark.svg" width="28" height="28" alt="">MedoX71T</a>
+      <nav aria-label="Project"><a href="#hardware">Hardware</a><a href="#usb">USB setup</a><a class="repo-link" href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore">GitHub<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" stroke="currentColor" stroke-width="1.6"/></svg></a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="stage" id="desktop" aria-labelledby="build-title">
+      <div class="wrap spread">
+        <h1 id="build-title"><span>macOS Ventura on my</span> <strong>HP 210 G1</strong></h1>
+        <figure class="screen">
+          <a id="open-desktop" class="frame" href="assets/Ventura.png" aria-label="Open my original Ventura desktop screenshot at 1366 by 768 pixels"><img id="desktop-proof" src="assets/Ventura.png" width="1366" height="768" fetchpriority="high" alt="My full HP 210 G1 desktop in Ventura, with About This Mac open on the left."></a>
+          <figcaption><span>My desktop · 1366 × 768</span><a href="assets/Ventura.png">Open original PNG<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 7V3h4M9 13h4V9M3 3l4 4m6 6-4-4" stroke="currentColor" stroke-width="1.5"/></svg></a></figcaption>
+        </figure>
+        <div class="opening">
+          <p>I use this 11.6-inch HP with <b>Ventura 13.7.8</b> and <b>OpenCore 1.0.8</b>. The desktop is from my patched installation, build <span class="number">22H730</span>.</p>
+          <p class="profile-note">About This Mac says “MacBook Air” because my EFI uses the <code>MacBookAir8,1</code> profile. It’s still an HP.</p>
+          <a class="stage-link" href="#hardware">Hardware and patches</a>
+          <fieldset id="backdrop" hidden><legend>Backdrop</legend><div class="cues"><label><input type="radio" name="light" value="night"><span>Night</span></label><label><input type="radio" name="light" value="dawn" checked><span>Dawn</span></label><label><input type="radio" name="light" value="day"><span>Day</span></label></div></fieldset>
         </div>
-        <aside class="spec" aria-label="Notebook record"><p class="index">Notebook record / 210 G1</p><dl><div><dt>System</dt><dd>Ventura 13.7.8 · 22H730</dd></div><div><dt>Bootloader</dt><dd>OpenCore 1.0.8 · X64</dd></div><div><dt>Processor</dt><dd>Intel Core i3-4010U</dd></div><div><dt>Graphics</dt><dd>Intel HD Graphics 4400</dd></div><div><dt>Memory</dt><dd>8 GB DDR3</dd></div></dl></aside>
+      </div>
+      <div class="horizon" aria-hidden="true"></div>
+    </section>
+    <div class="wrap reading">
+      <section id="hardware" class="entry" aria-labelledby="hardware-title">
+        <h2 id="hardware-title">Inside this HP</h2>
+        <div class="entry-body hardware-body">
+          <dl class="hardware-list"><div><dt>Processor</dt><dd>Intel Core i3-4010U, 1.70 GHz</dd></div><div><dt>Graphics</dt><dd>Intel HD Graphics 4400</dd></div><div><dt>Memory</dt><dd>8 GB DDR3, 1600 MHz</dd></div><div><dt>Built-in display</dt><dd>11.6 inches, 1366 × 768</dd></div></dl>
+          <p>My Ventura system already has the Intel Haswell graphics patches. The USB map and audio layout (<code>alcid=13</code>) are in the EFI; system-volume patches are not. Copying the EFI alone won’t reproduce a fresh installation.</p>
+          <a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/docs/hardware.md">Read the hardware and patch record</a>
+        </div>
       </section>
-      <section id="desktop" class="block" aria-labelledby="desktop-title"><div class="section-title"><span class="index">01 / DESKTOP</span><h2 id="desktop-title">My Ventura desktop.</h2></div>
-        <figure class="desktop"><a href="assets/Ventura.png" aria-label="Open MedoX71T’s original 1366 by 768 Ventura screenshot"><img src="assets/Ventura.png" width="1366" height="768" alt="Full Ventura desktop on MedoX71T’s HP 210 G1, including the About This Mac window."></a><figcaption><b>FIG. 01</b> &nbsp; Ventura 13.7.8 on my HP 210 G1 · <a href="assets/Ventura.png">Open original PNG, 1366 × 768</a></figcaption></figure>
-        <p class="note">“MacBook Air” is the configured SMBIOS identity. The physical machine is the HP 210 G1 shown in the notebook record.</p>
+      <section id="status" class="entry" aria-labelledby="files-title">
+        <h2 id="files-title">EFI files</h2>
+        <div class="entry-body"><dl class="files"><div><dt>Ventura 13.7.8</dt><dd>My working configuration with four private identity fields removed. <a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/tree/main/EFI">Browse the EFI template</a>.</dd></div><div><dt>Monterey 12.7.6</dt><dd>A historical configuration, kept separately. I haven’t retested it for this release. <a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/tree/main/macos%20Monterey%2012.7.6">Browse the archive</a>.</dd></div></dl></div>
       </section>
-      <section id="status" class="block" aria-labelledby="status-title"><div class="section-title"><span class="index">02 / STATUS</span><h2 id="status-title">Which macOS version?</h2></div>
-        <dl class="ledger"><div><dt>Ventura <small>13.7.8</small></dt><dd><b class="baseline">Working baseline</b><span>Build 22H730 on my patched installation. The public EFI template omits machine identities.</span></dd></div><div><dt>Monterey <small>12.7.6</small></dt><dd><b>Historical</b><span>Separate legacy configuration. Not retested or included in the Ventura package.</span></dd></div></dl>
+      <section id="usb" class="entry" aria-labelledby="usb-title">
+        <h2 id="usb-title">Try it on USB</h2>
+        <div class="entry-body"><p>Keep your internal EFI as it is for the first test.</p>
+          <ol class="procedure"><li><b>Prove your way back.</b> Back up your data and boot your existing Ventura system from a known-good recovery USB. Set that USB aside.</li><li><b>Prepare a second USB.</b> Copy the complete <code>EFI/</code> directory to the root of its EFI partition. On that USB, copy <code>OC/config.example.plist</code> to <code>OC/config.plist</code> and fill in your own serial, MLB, UUID and ROM. Keep them private.</li><li><b>Boot from the test USB.</b> Check the private config with OpenCore 1.0.8’s <code>ocvalidate</code>. Select the USB in the one-time firmware boot menu and try the existing Ventura installation.</li></ol>
+          <div class="more"><a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/docs/first-boot.md">Full USB guide</a><a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/RELEASE_CHECKSUMS.md">Verify the download</a></div>
+        </div>
       </section>
-      <section id="usb" class="block" aria-labelledby="usb-title"><div class="section-title"><span class="index">03 / PROCEDURE</span><h2 id="usb-title">Keep the working EFI.</h2></div>
-        <ol class="steps"><li><strong>Prove you can get back.</strong> Back up your data and boot Ventura once from a known-good recovery USB. Keep that USB unchanged.</li><li><strong>Personalize a second USB.</strong> Put the complete <code>EFI/</code> at the root of its EFI partition. Copy <code>OC/config.example.plist</code> to <code>OC/config.plist</code> inside that EFI and fill in your own serial, MLB, UUID and ROM. Never publish them.</li><li><strong>Test the USB before changing the internal EFI.</strong> Check the private config with OpenCore 1.0.8’s validator. Select the USB in the one-time firmware boot menu and boot the existing Ventura system.</li></ol>
-      </section>
-    </main>
-    <footer><span>Field notes by <a href="https://github.com/MedoX71T">MedoX71T</a></span><span><a href="compatibility.json">Compatibility JSON</a> · <a href="llms.txt">Source index</a></span></footer>
-  </div>
-</body></html>
+    </div>
+  </main>
+  <footer class="foot"><div class="wrap foot-inner"><span>OpenCore Field Notes by <a href="https://github.com/MedoX71T">MedoX71T</a></span><div><a href="compatibility.json">Compatibility JSON</a><a href="llms.txt">Source index</a></div></div></footer>
+</body>
+</html>

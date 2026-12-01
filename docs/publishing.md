@@ -11,6 +11,8 @@ For MedoX71T’s repository settings:
 - **Social preview:** use [the 1280 × 640 artwork](assets/social-preview.png) in the repository’s social-preview setting. The [README banner](assets/field-notes.svg) lives in Git, so it travels with forks and archives.
 - **Optional GitHub Pages:** the static entry is `docs/index.html`, with no build dependencies. Publish from `/docs` on the default branch if wanted. The page points back to the repository as the canonical source; do not advertise a Pages URL until it is live.
 
+The site self-hosts [Allerta Stencil](https://fonts.google.com/specimen/Allerta+Stencil) for the model lettering. Its [SIL Open Font License](assets/fonts/Allerta-Stencil-OFL.txt) travels with the font. MedoX71T’s [original screenshot](assets/Ventura.png) is byte-pinned: its native dimensions and SHA-256 are in the [compatibility record](compatibility.json), rather than written into the PNG. The share card embeds the method used to create it. The browser’s fallback icon is derived from [the horizon mark](assets/field-mark.svg).
+
 ## Publication checks
 
 1. Run the [template and archive checks](../RELEASE_CHECKSUMS.md). Resolve upstream validator findings or document their scope; don’t interpret a green ZIP check as a hardware pass.

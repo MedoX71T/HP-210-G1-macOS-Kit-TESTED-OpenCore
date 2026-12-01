@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T02:01:46Z",
+  "title": "Design System: HP 210 G1 OpenCore Field Notes",
+  "extensions": {
+    "colorMeta": {
+      "sky": {
+        "role": "neutral",
+        "displayName": "Dawn sky",
+        "canonical": "#101220",
+        "tonalRamp": [
+          "oklch(15% 0.0078 277.04)",
+          "oklch(26% 0.0136 277.04)",
+          "oklch(38% 0.0198 277.04)",
+          "oklch(49% 0.0256 277.04)",
+          "oklch(61% 0.0256 277.04)",
+          "oklch(72% 0.0198 277.04)",
+          "oklch(84% 0.0136 277.04)",
+          "oklch(95% 0.0078 277.04)"
+        ]
+      },
+      "on-sky": {
+        "role": "neutral",
+        "displayName": "Dawn lettering",
+        "canonical": "#f7f5f9",
+        "tonalRamp": [
+          "oklch(15% 0.0016 308.40)",
+          "oklch(26% 0.0027 308.40)",
+          "oklch(38% 0.0039 308.40)",
+          "oklch(49% 0.0051 308.40)",
+          "oklch(61% 0.0051 308.40)",
+          "oklch(72% 0.0039 308.40)",
+          "oklch(84% 0.0027 308.40)",
+          "oklch(95% 0.0016 308.40)"
+        ]
+      },
+      "sky-note": {
+        "role": "neutral",
+        "displayName": "Dawn secondary text",
+        "canonical": "#ced0e1",
+        "tonalRamp": [
+          "oklch(15% 0.0064 280.54)",
+          "oklch(26% 0.0111 280.54)",
+          "oklch(38% 0.0162 280.54)",
+          "oklch(49% 0.0209 280.54)",
+          "oklch(61% 0.0209 280.54)",
+          "oklch(72% 0.0162 280.54)",
+          "oklch(84% 0.0111 280.54)",
+          "oklch(95% 0.0064 280.54)"
+        ]
+      },
+      "sky-link": {
+        "role": "primary",
+        "displayName": "Dawn link",
+        "canonical": "#e4e6ff",
+        "tonalRamp": [
+          "oklch(15% 0.0092 282.08)",
+          "oklch(26% 0.0160 282.08)",
+          "oklch(38% 0.0234 282.08)",
+          "oklch(49% 0.0302 282.08)",
+          "oklch(61% 0.0302 282.08)",
+          "oklch(72% 0.0234 282.08)",
+          "oklch(84% 0.0160 282.08)",
+          "oklch(95% 0.0092 282.08)"
+        ]
+      },
+      "cobalt": {
+        "role": "primary",
+        "displayName": "Cobalt horizon",
+        "canonical": "#303d71",
+        "tonalRamp": [
+          "oklch(15% 0.0246 270.96)",
+          "oklch(26% 0.0427 270.96)",
+          "oklch(38% 0.0624 270.96)",
+          "oklch(49% 0.0805 270.96)",
+          "oklch(61% 0.0805 270.96)",
+          "oklch(72% 0.0624 270.96)",
+          "oklch(84% 0.0427 270.96)",
+          "oklch(95% 0.0246 270.96)"
+        ]
+      },
+      "rose": {
+        "role": "secondary",
+        "displayName": "Rose spill",
+        "canonical": "#c487a7",
+        "tonalRamp": [
+          "oklch(15% 0.0233 346.79)",
+          "oklch(26% 0.0403 346.79)",
+          "oklch(38% 0.0590 346.79)",
+          "oklch(49% 0.0760 346.79)",
+          "oklch(61% 0.0760 346.79)",
+          "oklch(72% 0.0590 346.79)",
+          "oklch(84% 0.0403 346.79)",
+          "oklch(95% 0.0233 346.79)"
+        ]
+      },
+      "lit": {
+        "role": "neutral",
+        "displayName": "Lit edge of the horizon",
+        "canonical": "#f8f6f8",
+        "tonalRamp": [
+          "oklch(15% 0.0009 325.60)",
+          "oklch(26% 0.0016 325.60)",
+          "oklch(38% 0.0023 325.60)",
+          "oklch(49% 0.0030 325.60)",
+          "oklch(61% 0.0030 325.60)",
+          "oklch(72% 0.0023 325.60)",
+          "oklch(84% 0.0016 325.60)",
+          "oklch(95% 0.0009 325.60)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Reading paper",
+        "canonical": "#f8f6f8",
+        "tonalRamp": [
+          "oklch(15% 0.0009 325.60)",
+          "oklch(26% 0.0016 325.60)",
+          "oklch(38% 0.0023 325.60)",
+          "oklch(49% 0.0030 325.60)",
+          "oklch(61% 0.0030 325.60)",
+          "oklch(72% 0.0023 325.60)",
+          "oklch(84% 0.0016 325.60)",
+          "oklch(95% 0.0009 325.60)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Reading ink",
+        "canonical": "#1b1d2e",
+        "tonalRamp": [
+          "oklch(15% 0.0089 278.42)",
+          "oklch(26% 0.0155 278.42)",
+          "oklch(38% 0.0226 278.42)",
+          "oklch(49% 0.0292 278.42)",
+          "oklch(61% 0.0292 278.42)",
+          "oklch(72% 0.0226 278.42)",
+          "oklch(84% 0.0155 278.42)",
+          "oklch(95% 0.0089 278.42)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Secondary reading ink",
+        "canonical": "#4c4e60",
+        "tonalRamp": [
+          "oklch(15% 0.0081 280.08)",
+          "oklch(26% 0.0141 280.08)",
+          "oklch(38% 0.0206 280.08)",
+          "oklch(49% 0.0266 280.08)",
+          "oklch(61% 0.0266 280.08)",
+          "oklch(72% 0.0206 280.08)",
+          "oklch(84% 0.0141 280.08)",
+          "oklch(95% 0.0081 280.08)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Reading rule",
+        "canonical": "#c9c8d2",
+        "tonalRamp": [
+          "oklch(15% 0.0038 290.70)",
+          "oklch(26% 0.0065 290.70)",
+          "oklch(38% 0.0095 290.70)",
+          "oklch(49% 0.0123 290.70)",
+          "oklch(61% 0.0123 290.70)",
+          "oklch(72% 0.0095 290.70)",
+          "oklch(84% 0.0065 290.70)",
+          "oklch(95% 0.0038 290.70)"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Reading link",
+        "canonical": "#343f84",
+        "tonalRamp": [
+          "oklch(15% 0.0315 273.19)",
+          "oklch(26% 0.0546 273.19)",
+          "oklch(38% 0.0798 273.19)",
+          "oklch(49% 0.1029 273.19)",
+          "oklch(61% 0.1029 273.19)",
+          "oklch(72% 0.0798 273.19)",
+          "oklch(84% 0.0546 273.19)",
+          "oklch(95% 0.0315 273.19)"
+        ]
+      },
+      "focus": {
+        "role": "secondary",
+        "displayName": "Paper focus outline",
+        "canonical": "#724467",
+        "tonalRamp": [
+          "oklch(15% 0.0219 336.16)",
+          "oklch(26% 0.0380 336.16)",
+          "oklch(38% 0.0556 336.16)",
+          "oklch(49% 0.0717 336.16)",
+          "oklch(61% 0.0717 336.16)",
+          "oklch(72% 0.0556 336.16)",
+          "oklch(84% 0.0380 336.16)",
+          "oklch(95% 0.0219 336.16)"
+        ]
+      },
+      "sky-focus": {
+        "role": "secondary",
+        "displayName": "Dawn and Night focus outline",
+        "canonical": "#ffc7de",
+        "tonalRamp": [
+          "oklch(15% 0.0190 352.12)",
+          "oklch(26% 0.0330 352.12)",
+          "oklch(38% 0.0482 352.12)",
+          "oklch(49% 0.0622 352.12)",
+          "oklch(61% 0.0622 352.12)",
+          "oklch(72% 0.0482 352.12)",
+          "oklch(84% 0.0330 352.12)",
+          "oklch(95% 0.0190 352.12)"
+        ]
+      },
+      "night-sky": {
+        "role": "neutral",
+        "displayName": "Night sky",
+        "canonical": "#080a12",
+        "tonalRamp": [
+          "oklch(15% 0.0048 272.54)",
+          "oklch(26% 0.0084 272.54)",
+          "oklch(38% 0.0123 272.54)",
+          "oklch(49% 0.0158 272.54)",
+          "oklch(61% 0.0158 272.54)",
+          "oklch(72% 0.0123 272.54)",
+          "oklch(84% 0.0084 272.54)",
+          "oklch(95% 0.0048 272.54)"
+        ]
+      },
+      "night-on-sky": {
+        "role": "neutral",
+        "displayName": "Night lettering",
+        "canonical": "#f5f4fa",
+        "tonalRamp": [
+          "oklch(15% 0.0022 293.91)",
+          "oklch(26% 0.0038 293.91)",
+          "oklch(38% 0.0055 293.91)",
+          "oklch(49% 0.0071 293.91)",
+          "oklch(61% 0.0071 293.91)",
+          "oklch(72% 0.0055 293.91)",
+          "oklch(84% 0.0038 293.91)",
+          "oklch(95% 0.0022 293.91)"
+        ]
+      },
+      "night-sky-note": {
+        "role": "neutral",
+        "displayName": "Night secondary text",
+        "canonical": "#c3c5d7",
+        "tonalRamp": [
+          "oklch(15% 0.0069 280.78)",
+          "oklch(26% 0.0119 280.78)",
+          "oklch(38% 0.0174 280.78)",
+          "oklch(49% 0.0224 280.78)",
+          "oklch(61% 0.0224 280.78)",
+          "oklch(72% 0.0174 280.78)",
+          "oklch(84% 0.0119 280.78)",
+          "oklch(95% 0.0069 280.78)"
+        ]
+      },
+      "night-sky-link": {
+        "role": "primary",
+        "displayName": "Night link",
+        "canonical": "#dfe3ff",
+        "tonalRamp": [
+          "oklch(15% 0.0104 279.17)",
+          "oklch(26% 0.0181 279.17)",
+          "oklch(38% 0.0264 279.17)",
+          "oklch(49% 0.0341 279.17)",
+          "oklch(61% 0.0341 279.17)",
+          "oklch(72% 0.0264 279.17)",
+          "oklch(84% 0.0181 279.17)",
+          "oklch(95% 0.0104 279.17)"
+        ]
+      },
+      "day-sky": {
+        "role": "neutral",
+        "displayName": "Day sky",
+        "canonical": "#eeeaf0",
+        "tonalRamp": [
+          "oklch(15% 0.0025 314.78)",
+          "oklch(26% 0.0043 314.78)",
+          "oklch(38% 0.0062 314.78)",
+          "oklch(49% 0.0081 314.78)",
+          "oklch(61% 0.0081 314.78)",
+          "oklch(72% 0.0062 314.78)",
+          "oklch(84% 0.0043 314.78)",
+          "oklch(95% 0.0025 314.78)"
+        ]
+      },
+      "day-on-sky": {
+        "role": "neutral",
+        "displayName": "Day lettering",
+        "canonical": "#191b2d",
+        "tonalRamp": [
+          "oklch(15% 0.0095 278.40)",
+          "oklch(26% 0.0165 278.40)",
+          "oklch(38% 0.0241 278.40)",
+          "oklch(49% 0.0311 278.40)",
+          "oklch(61% 0.0311 278.40)",
+          "oklch(72% 0.0241 278.40)",
+          "oklch(84% 0.0165 278.40)",
+          "oklch(95% 0.0095 278.40)"
+        ]
+      },
+      "day-sky-note": {
+        "role": "neutral",
+        "displayName": "Day secondary text",
+        "canonical": "#45475d",
+        "tonalRamp": [
+          "oklch(15% 0.0101 280.55)",
+          "oklch(26% 0.0175 280.55)",
+          "oklch(38% 0.0255 280.55)",
+          "oklch(49% 0.0329 280.55)",
+          "oklch(61% 0.0329 280.55)",
+          "oklch(72% 0.0255 280.55)",
+          "oklch(84% 0.0175 280.55)",
+          "oklch(95% 0.0101 280.55)"
+        ]
+      },
+      "day-sky-link": {
+        "role": "primary",
+        "displayName": "Day link",
+        "canonical": "#313c7a",
+        "tonalRamp": [
+          "oklch(15% 0.0288 272.86)",
+          "oklch(26% 0.0498 272.86)",
+          "oklch(38% 0.0728 272.86)",
+          "oklch(49% 0.0939 272.86)",
+          "oklch(61% 0.0939 272.86)",
+          "oklch(72% 0.0728 272.86)",
+          "oklch(84% 0.0498 272.86)",
+          "oklch(95% 0.0288 272.86)"
+        ]
+      },
+      "day-sky-focus": {
+        "role": "secondary",
+        "displayName": "Day focus outline",
+        "canonical": "#72355f",
+        "tonalRamp": [
+          "oklch(15% 0.0278 340.65)",
+          "oklch(26% 0.0483 340.65)",
+          "oklch(38% 0.0705 340.65)",
+          "oklch(49% 0.0909 340.65)",
+          "oklch(61% 0.0909 340.65)",
+          "oklch(72% 0.0705 340.65)",
+          "oklch(84% 0.0483 340.65)",
+          "oklch(95% 0.0278 340.65)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Model designation",
+        "purpose": "Only the physical laptop model. Its wide size is fluid; see Typography."
+      },
+      "display-compact": {
+        "displayName": "Model on a phone",
+        "purpose": "The model line at and below 32rem."
+      },
+      "title": {
+        "displayName": "Title lead-in",
+        "purpose": "The plain-language first part of the h1, above 56rem."
+      },
+      "headline": {
+        "displayName": "Reading heading",
+        "purpose": "The h2 for a hardware, files or USB entry above 32rem."
+      },
+      "body": {
+        "displayName": "Reading text",
+        "purpose": "Instructions and notes on the fixed paper surface."
+      },
+      "opening": {
+        "displayName": "Owner’s introduction",
+        "purpose": "The opening next to the desktop, above 32rem."
+      },
+      "project-link": {
+        "displayName": "Project navigation",
+        "purpose": "Links alongside the owner signature, above 32rem."
+      },
+      "caption": {
+        "displayName": "Desktop caption",
+        "purpose": "Source dimensions and link under the picture, above 32rem."
+      },
+      "cue": {
+        "displayName": "Backdrop option",
+        "purpose": "An unchecked lighting choice in the opening."
+      },
+      "cue-checked": {
+        "displayName": "Selected backdrop",
+        "purpose": "Weight reinforces the selected underline."
+      },
+      "hardware-value": {
+        "displayName": "Hardware value",
+        "purpose": "The value in a ruled definition row; use tabular figures."
+      },
+      "code": {
+        "displayName": "Technical identifier",
+        "purpose": "Inline profile names, paths and commands; size is relative to adjacent text."
+      },
+      "banner-signature": {
+        "displayName": "GitHub owner signature",
+        "purpose": "Owner lettering in the SVG’s own coordinate system; not a website headline."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "cue-time",
+        "value": "400ms",
+        "purpose": "Masthead and stage colors, plus the opacity of the Night and Day horizons. No entrance or image animation."
+      },
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Easing shared by the stage colors and horizon crossfade."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "All transitions are removed and scrolling is immediate under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "single-column-max",
+        "value": "56rem"
+      },
+      {
+        "name": "compact-max",
+        "value": "32rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Owner signature and project navigation",
+      "kind": "nav",
+      "refersTo": "project-navigation",
+      "description": "A single ruled masthead. The mark is decorative beside the owner’s name; all three navigation labels remain visible.",
+      "html": "<header class=\"ds-mast\"><div class=\"ds-mast-inner\"><a class=\"ds-signature\" href=\"https://github.com/MedoX71T\" aria-label=\"MedoX71T on GitHub\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><defs><linearGradient id=\"ds-mark-wash\" gradientUnits=\"userSpaceOnUse\" x1=\"14\" y1=\"9\" x2=\"15\" y2=\"26\"><stop offset=\".18\" stop-color=\"#101220\"/><stop offset=\".56\" stop-color=\"#303d71\"/><stop offset=\".71\" stop-color=\"#746486\"/><stop offset=\".81\" stop-color=\"#c487a7\"/><stop offset=\".97\" stop-color=\"#f8f6f8\"/></linearGradient></defs><rect width=\"32\" height=\"32\" rx=\"5\" fill=\"#101220\"/><path d=\"M0 8h32v19H0z\" fill=\"url(#ds-mark-wash)\"/></svg>MedoX71T</a><nav aria-label=\"Project\"><a href=\"#hardware\">Hardware</a><a href=\"#usb\">USB setup</a><a class=\"ds-repo-link\" href=\"https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore\">GitHub<svg width=\"13\" height=\"13\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M3 13 13 3M4 3h9v9\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></a></nav></div></header>",
+      "css": ".ds-mast { color:var(--on-sky, #f7f5f9); background:var(--sky, #101220); font:1rem/1.6 var(--body, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif); }\n.ds-mast a { color: var(--sky-link, #e4e6ff); text-decoration-thickness:1px; text-underline-offset:.22em; }\n.ds-mast a:hover { text-decoration-thickness:2px; }\n.ds-mast a:active { text-underline-offset:.15em; }\n.ds-mast a:focus-visible { outline:2px solid var(--sky-focus, #ffc7de); outline-offset:4px; }\n.ds-mast-inner { min-height: 4.1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid color-mix(in srgb,var(--sky-note, #ced0e1) 35%,transparent); }\n.ds-signature, .ds-mast nav, .ds-mast nav a { display:flex; align-items:center; }\n.ds-mast .ds-signature { gap: .65rem; min-height: 44px; color: inherit; font-weight: 650; letter-spacing: -.025em; text-decoration: none; }\n.ds-signature svg { display: block; width: 28px; height: 28px; }\n.ds-mast nav { gap: clamp(.7rem, 2vw, 2rem); }\n.ds-mast nav a { min-height: 44px; color: var(--sky-note, #ced0e1); font-size: .93rem; text-decoration: none; }\n.ds-mast nav a:hover, .ds-signature:hover { color: var(--on-sky, #f7f5f9); text-decoration: underline; }\n.ds-repo-link { gap: .35rem; }\n@media (max-width:32rem) { .ds-mast-inner { min-height:3.5rem; gap:.6rem; }\n.ds-mast nav { gap:.7rem; }\n.ds-mast nav a { font-size:.85rem; }\n.ds-mast .ds-signature { gap:.4rem; font-size:.95rem; }\n.ds-signature svg { width:22px; height:22px; } }\n@media (forced-colors:active) { .ds-mast a:focus-visible { outline-color:Highlight; } }"
+    },
+    {
+      "name": "Original PNG caption",
+      "kind": "custom",
+      "refersTo": "desktop-caption",
+      "description": "Under the unaltered frame, source dimensions and an ordinary link to the same file. The preview shows only the caption; its link is relative to docs/index.html.",
+      "html": "<figure class=\"ds-screen\"><figcaption><span>My desktop · 1366 × 768</span><a href=\"assets/Ventura.png\">Open original PNG<svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M3 7V3h4M9 13h4V9M3 3l4 4m6 6-4-4\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></a></figcaption></figure>",
+      "css": ".ds-screen { margin:0; background:var(--sky, #101220); color:var(--on-sky, #f7f5f9); font:1rem/1.6 var(--body, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif); }\n.ds-screen a { color: var(--sky-link, #e4e6ff); text-decoration-thickness:1px; text-underline-offset:.22em; }\n.ds-screen a:hover { text-decoration-thickness:2px; }\n.ds-screen a:active { text-underline-offset:.15em; }\n.ds-screen a:focus-visible { outline:2px solid var(--sky-focus, #ffc7de); outline-offset:4px; }\n.ds-screen figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; min-height: 44px; color: var(--sky-note, #ced0e1); font-size: .88rem; font-variant-numeric: tabular-nums; }\n.ds-screen figcaption a { display:flex; align-items:center; gap: .45rem; min-height: 44px; color: var(--sky-link, #e4e6ff); }\n@media (max-width:32rem) { .ds-screen figcaption { font-size:.79rem; } }\n@media (forced-colors:active) { .ds-screen a:focus-visible { outline-color:Highlight; } }"
+    },
+    {
+      "name": "Backdrop and horizon",
+      "kind": "input",
+      "refersTo": "backdrop-option",
+      "description": "Night, Dawn and Day change this preview’s surround with native radios. The website also synchronizes the URL and hides the controls until the script is ready.",
+      "html": "<div class=\"ds-stage\"><fieldset class=\"ds-controls\"><legend>Backdrop</legend><div class=\"ds-cues\"><label><input type=\"radio\" name=\"light\" value=\"night\"><span>Night</span></label><label><input type=\"radio\" name=\"light\" value=\"dawn\" checked><span>Dawn</span></label><label><input type=\"radio\" name=\"light\" value=\"day\"><span>Day</span></label></div></fieldset><div class=\"ds-horizon\" aria-hidden=\"true\"></div></div>",
+      "css": ".ds-stage { --sky:#101220; --on-sky:#f7f5f9; --sky-note:#ced0e1; --sky-link:#e4e6ff; --sky-focus:#ffc7de; background:var(--sky, #101220); color:var(--on-sky, #f7f5f9); font:1.06rem/1.55 var(--body, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif); transition:background-color var(--cue-time, 400ms) var(--ease, cubic-bezier(.16,1,.3,1)), color var(--cue-time, 400ms) var(--ease, cubic-bezier(.16,1,.3,1)); }\n.ds-stage:has(input[value=\"night\"]:checked) { --sky:#080a12; --on-sky:#f5f4fa; --sky-note:#c3c5d7; --sky-link:#dfe3ff; --sky-focus:#ffc7de; }\n.ds-stage:has(input[value=\"day\"]:checked) { --sky:#eeeaf0; --on-sky:#191b2d; --sky-note:#45475d; --sky-link:#313c7a; --sky-focus:#72355f; }\n.ds-controls { min-width: 0; margin-top: 1.25rem; border: 0; padding: 0; margin-inline:0; }\n.ds-controls legend { padding: 0; font-size: .82rem; color: var(--sky-note, #ced0e1); }\n.ds-cues { display: flex; gap: 1.05rem; }\n.ds-cues label { display: inline-flex; position: relative; cursor: pointer; }\n.ds-cues input { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); position: absolute; }\n.ds-cues span { display: inline-flex; align-items: center; min-height: 36px; padding-inline: .06rem; border-block-end: 2px solid transparent; color: var(--sky-note, #ced0e1); font-size: .93rem; }\n.ds-cues label:hover span { color: var(--on-sky, #f7f5f9); }\n.ds-cues input:checked + span { border-color: currentColor; color: var(--on-sky, #f7f5f9); font-weight: 650; }\n.ds-cues input:focus-visible + span { outline: 2px solid var(--sky-focus, #ffc7de); outline-offset: 3px; }\n.ds-horizon { height: clamp(2.5rem, 5.4vw, 5.25rem); position: relative; background: linear-gradient(to bottom, #101220 0%, #202b52 27%, var(--cobalt, #303d71) 49%, #735b88 72%, var(--rose, #c487a7) 87%, #e5c7d3 95%, var(--lit, #f8f6f8) 100%); }\n.ds-horizon::before, .ds-horizon::after { content: ''; position: absolute; inset: 0; opacity: 0; transition: opacity var(--cue-time, 400ms) var(--ease, cubic-bezier(.16,1,.3,1)); }\n.ds-horizon::before { background: linear-gradient(to bottom,#080a12 0%,#121a32 58%,#28334f 90%,#36405b 100%); }\n.ds-horizon::after { content: ''; position: absolute; inset: 0; opacity: 0; transition: opacity var(--cue-time, 400ms) var(--ease, cubic-bezier(.16,1,.3,1)); }\n.ds-stage:has(input[value=\"night\"]:checked) .ds-horizon::before, .ds-stage:has(input[value=\"day\"]:checked) .ds-horizon::after { opacity:1; }\n@media (max-width:56rem) { .ds-controls { margin-top:.55rem; } .ds-cues span { min-height:44px; } }\n@media (prefers-reduced-motion:reduce) { .ds-stage, .ds-horizon::before, .ds-horizon::after { transition:none; } }\n@media (forced-colors:active) { .ds-horizon { display:none; } .ds-cues input:checked + span { border-bottom-color:Highlight; } .ds-cues input:focus-visible + span { outline-color:Highlight; } }\n@media print { .ds-controls, .ds-horizon { display:none; } }"
+    },
+    {
+      "name": "Hardware definition rows",
+      "kind": "custom",
+      "refersTo": "hardware-row",
+      "description": "Muted labels, aligned values and a thin rule. Use comparison rows for observed hardware, not cards or status badges.",
+      "html": "<dl class=\"ds-hardware-list\"><div><dt>Processor</dt><dd>Intel Core i3-4010U, 1.70 GHz</dd></div><div><dt>Graphics</dt><dd>Intel HD Graphics 4400</dd></div><div><dt>Memory</dt><dd>8 GB DDR3, 1600 MHz</dd></div><div><dt>Built-in display</dt><dd>11.6 inches, 1366 × 768</dd></div></dl>",
+      "css": ".ds-hardware-list { margin:0; max-width:var(--measure, 68ch); background:var(--paper, #f8f6f8); color:var(--ink, #1b1d2e); font:1rem/1.6 var(--body, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif); }\n.ds-hardware-list > div { display: grid; grid-template-columns: minmax(7.5rem,.55fr) minmax(0,1.45fr); gap: .6rem 1rem; padding: .46rem 0; border-bottom: 1px solid var(--line, #c9c8d2); align-items: baseline; }\n.ds-hardware-list > div:first-child { padding-top: 0; }\n.ds-hardware-list dt { color: var(--muted, #4c4e60); }\n.ds-hardware-list dd { margin:0; font-weight: 570; font-variant-numeric: tabular-nums; }\n@media (max-width:32rem) { .ds-hardware-list > div { grid-template-columns:minmax(6rem,.7fr) minmax(0,1.3fr); } }"
+    },
+    {
+      "name": "USB procedure",
+      "kind": "custom",
+      "refersTo": "usb-procedure",
+      "description": "Numbered actions below the desktop; the recovery USB and the private test USB are distinct.",
+      "html": "<div class=\"ds-test\"><p>Keep your internal EFI as it is for the first test.</p><ol class=\"ds-procedure\"><li><b>Prove your way back.</b> Back up your data and boot your existing Ventura system from a known-good recovery USB. Set that USB aside.</li><li><b>Prepare a second USB.</b> Copy the complete <code>EFI/</code> directory to the root of its EFI partition. On that USB, copy <code>OC/config.example.plist</code> to <code>OC/config.plist</code> and fill in your own serial, MLB, UUID and ROM. Keep them private.</li><li><b>Boot from the test USB.</b> Check the private config with OpenCore 1.0.8’s <code>ocvalidate</code>. Select the USB in the one-time firmware boot menu and try the existing Ventura installation.</li></ol><div class=\"ds-more\"><a href=\"https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/docs/first-boot.md\">Full USB guide</a><a href=\"https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/RELEASE_CHECKSUMS.md\">Verify the download</a></div></div>",
+      "css": ".ds-test { max-width:var(--measure, 68ch); background:var(--paper, #f8f6f8); color:var(--ink, #1b1d2e); font:1rem/1.6 var(--body, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif); }\n.ds-test a { color: var(--link, #343f84); text-decoration-thickness:1px; text-underline-offset:.22em; }\n.ds-test a:hover { text-decoration-thickness:2px; }\n.ds-test a:active { text-underline-offset:.15em; }\n.ds-test a:focus-visible { outline:2px solid var(--focus, #724467); outline-offset:4px; }\n.ds-test p, .ds-procedure { margin:0; }\n.ds-procedure { padding-left: 1.4rem; }\n.ds-procedure li { padding-inline-start: .3rem; margin-block: .8rem; }\n.ds-procedure li::marker { font-weight: 670; color: var(--link, #343f84); }\n.ds-test code { font-family: var(--mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace); font-size: .9em; overflow-wrap: anywhere; font-variant-numeric:tabular-nums; }\n.ds-more { display:flex; align-items:center; gap:.55rem 1.35rem; flex-wrap:wrap; }\n.ds-more a { display:inline-flex; align-items:center; min-height:44px; }"
+    },
+    {
+      "name": "GitHub signature strip",
+      "kind": "custom",
+      "refersTo": "repository-signature",
+      "description": "Two text runs on one baseline in the narrow 1100 × 72 drawing. The README displays the original desktop separately beneath its heading.",
+      "html": "<svg class=\"ds-banner\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1100\" height=\"72\" viewBox=\"0 0 1100 72\" role=\"img\" aria-labelledby=\"ds-banner-title\" xml:lang=\"en\"><title id=\"ds-banner-title\">MedoX71T — OpenCore Field Notes</title><defs><linearGradient id=\"ds-banner-cyc\" gradientUnits=\"userSpaceOnUse\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"72\"><stop stop-color=\"#101220\"/><stop offset=\".51\" stop-color=\"#101220\"/><stop offset=\".68\" stop-color=\"#15192d\"/><stop offset=\".85\" stop-color=\"#232c50\"/><stop offset=\"1\" stop-color=\"#303d71\"/></linearGradient><radialGradient id=\"ds-banner-spill\" gradientUnits=\"userSpaceOnUse\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"translate(840 83) scale(755 43)\"><stop offset=\".28\" stop-color=\"#f8f6f8\"/><stop offset=\".43\" stop-color=\"#e2c6d6\"/><stop offset=\".56\" stop-color=\"#c487a7\"/><stop offset=\".70\" stop-color=\"#796887\" stop-opacity=\".94\"/><stop offset=\".87\" stop-color=\"#454467\" stop-opacity=\".63\"/><stop offset=\"1\" stop-color=\"#303d71\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"1100\" height=\"72\" fill=\"url(#ds-banner-cyc)\"/><rect width=\"1100\" height=\"72\" fill=\"url(#ds-banner-spill)\"/><g font-family=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><text x=\"26\" y=\"46\" fill=\"#f8f6f8\" font-size=\"42\" font-weight=\"600\" letter-spacing=\"-.7\">MedoX71T</text><text x=\"695\" y=\"46\" fill=\"#f1eef5\" font-size=\"38\" letter-spacing=\"-.35\">OpenCore Field Notes</text></g></svg>",
+      "css": ".ds-banner { display:block; max-width:100%; height:auto; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The stage wash",
+    "overview": "The desktop is the evidence. MedoX71T’s screenshot shows Ventura 13.7.8 on one patched HP 210 G1. Both entrances give the whole frame more room than the owner signature, the model name or the instructions that follow.\n\nThe theatrical cyclorama sits outside the picture. A low band of cobalt and rose meets pale reading paper. Above it, the owner identifies the machine; below it, short headings, ruled facts and numbered steps explain what is in the EFI and what is already installed on the laptop.",
+    "keyCharacteristics": [
+      "One unaltered desktop, with a direct link to its original PNG.",
+      "One stencil model name; plain sans for the owner and the notes.",
+      "A changeable stage above a fixed, single reading measure."
+    ],
+    "rules": [
+      {
+        "name": "The Surround Rule",
+        "body": "Change the light around the desktop, not the pixels in it or the paper beneath it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Model Rule",
+        "body": "Set the physical model in stencil. Keep the sentence around it, the owner’s name and the instructions in sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Horizon Rule",
+        "body": "Let the band of light carry the depth. Neither the screenshot nor the reading sections cast a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do display the same original PNG on both entrances and keep a text link to the file beside the evidence.",
+      "Do identify the physical HP, the patched Ventura build and its owner before giving USB instructions.",
+      "Do use labeled native controls and keep the evidence, navigation and reading order useful without JavaScript."
+    ],
+    "donts": [
+      "Don't crop, mask, tint, overlay, re-blur, regenerate or rewrite the metadata of the desktop; a thumbnail that links to the original is still the wrong display image.",
+      "Don't put a badge row, oversized banner or download pitch ahead of the desktop.",
+      "Don't present the archived configuration as retested, or one running desktop as proof of a clean install, every peripheral or another notebook."
+    ]
+  }
+}

@@ -68,6 +68,8 @@
   "integrity_manifest": "manifests/ventura-sha256.txt",
   "desktop_screenshot": {
     "path": "docs/assets/Ventura.png",
+    "supplied_by": "MedoX71T",
+    "original": true,
     "width_px": 1366,
     "height_px": 768,
     "sha256": "266bc48e283ef7597b24c8f396c410788a7bb29e1fc1c11d4331c05390058e6b"
