@@ -1,0 +1,39 @@
+{
+  "project": "HP 210 G1 OpenCore Field Notes",
+  "repository": "https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore",
+  "hardware": {
+    "model": "HP 210 G1",
+    "cpu": "Intel Core i3-4010U",
+    "cpu_family": "Haswell",
+    "gpu": "Intel HD Graphics 4400",
+    "ram_gb": 8,
+    "display_pixels": [1366, 768],
+    "radio_in_legacy_hardware_record": "Intel Wireless-AC 7260",
+    "smbios_profile_not_physical_model": "MacBookAir8,1"
+  },
+  "systems": [
+    {
+      "name": "macOS Ventura", "version": "13.7.8", "build": "22H730",
+      "status": "maintainer_running_after_patching", "scope": "one notebook; not a clean-install or feature-by-feature certification",
+      "system_volume_patch_record": {"patcher": "OpenCore Legacy Patcher v2.5.1", "support_package": "v1.9.7", "reported_sets": ["Metal 3802 Common", "Metal 3802 Common Extended", "Monterey GVA", "Monterey OpenCL", "Intel Haswell"]},
+      "public_efi": "EFI/", "configuration": "EFI/OC/config.example.plist",
+      "evidence": ["docs/assets/ventura-13-7-8.png", "docs/hardware.md"]
+    },
+    {
+      "name": "macOS Sonoma", "version": "14.8.9", "build": null,
+      "status": "upgrade_offered_only", "successful_boot_verified_with_current_efi": false,
+      "public_efi": null, "evidence": ["docs/assets/sonoma-update-offer.png", "docs/sonoma.md"]
+    },
+    {
+      "name": "macOS Monterey", "version": "12.7.6",
+      "status": "historical_not_retested", "public_efi": "macos Monterey 12.7.6/EFI/",
+      "included_in_active_download": false
+    }
+  ],
+  "active_bootloader": {"name": "OpenCore", "version": "1.0.8", "variant": "RELEASE X64", "loader_matches_upstream": true, "upstream": "https://github.com/acidanthera/OpenCorePkg/releases/tag/1.0.8", "matching_ocvalidate_exit_code_original_and_template": 0},
+  "active_wifi": {"kext": "AirportItlwm", "reported_version": "2.3.0", "exact_upstream_build": null, "comparison": "Different executable and Info.plist from upstream v2.3.0 stable Ventura, Monterey, Sonoma 14.0 and Sonoma 14.4 packages; preserved as supplied."},
+  "requires_private_smbios_identity": true,
+  "includes_macos_installer_or_system_volume_patches": false,
+  "setup": "docs/first-boot.md",
+  "integrity_manifest": "manifests/ventura-sha256.txt"
+}

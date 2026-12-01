@@ -3,7 +3,10 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
-- Small README SEO improvements: added Table of Contents, CONTRIBUTING, ISSUE templates, diagnostics script, and release checksums automation.
+- Rebased the active template on the maintainer’s patched Ventura 13.7.8 EFI. Boot binaries and tuning are preserved; public templates omit machine identities. Monterey remains historical.
+- Retired the separate Sonoma 14.8 payload. Software Update offered Sonoma 14.8.9, but this baseline has no confirmed Sonoma boot. Added separate evidence images and a USB-first test/rollback guide.
+- Replaced generic release packaging and raw diagnostic collection with an exact file manifest, privacy checks and a Ventura-only template archive.
+- Small README SEO improvements: added Table of Contents, CONTRIBUTING, ISSUE templates, diagnostics script, and release checksums automation. *(Earlier unreleased work; the collection and packaging tools are superseded above.)*
 
 ## [v5.3] - 2026-01-06
 - Cumulative development through v5.3: release workflow, release asset checksums, README SEO and documentation improvements, diagnostics tooling, and CPU/GPU performance optimizations (power management and iGPU tuning).
@@ -27,4 +30,4 @@ All notable changes to this project will be documented in this file.
 ## [v1.0.0] - 2024-11-02
 - Initial release: OpenCore 1.0.5, kext updates, ACPI patches, and base EFI structure. Supported macOS Monterey (12.7.6).
 
-> See releases page for downloadable EFI packages: https://github.com/MedoX71T/HP210G1-Hackintosh/releases
+> See releases page for downloadable EFI packages: https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/releases

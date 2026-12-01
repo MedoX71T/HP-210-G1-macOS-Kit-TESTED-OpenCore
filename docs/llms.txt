@@ -1,0 +1,11 @@
+# HP 210 G1 OpenCore Field Notes
+
+> An independent OpenCore 1.0.8 Hackintosh configuration for the HP 210 G1 notebook (Intel Core i3-4010U, Intel HD Graphics 4400). The maintainer runs patched Ventura 13.7.8 (22H730). Sonoma 14.8.9 was offered in Software Update; no successful Sonoma boot with the current EFI is recorded. Monterey 12.7.6 is a separate historical profile.
+
+## Source of record
+
+- [Repository and screenshots](https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore): scope and first-hand evidence.
+- [Compatibility JSON](https://raw.githubusercontent.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/main/docs/compatibility.json): per-OS status and evidence paths relative to repository root.
+- [Hardware and patch record](https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/docs/hardware.md): configured hardware versus tested behavior.
+- [USB preparation](https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/docs/first-boot.md): the public EFI requires private identity values.
+- [Sonoma test protocol](https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/blob/main/docs/sonoma.md): what evidence a successful upgrade report requires.
