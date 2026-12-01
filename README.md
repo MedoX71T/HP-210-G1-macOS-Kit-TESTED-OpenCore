@@ -1,37 +1,34 @@
 # HP 210 G1 Hackintosh · OpenCore Field Notes
 
-![HP 210 G1 OpenCore Field Notes: the notebook and its boot path](docs/assets/field-notes.svg)
+![HP 210 G1 OpenCore Field Notes by MedoX71T](docs/assets/field-notes.svg)
 
-This is the **OpenCore 1.0.8** EFI from **MedoX71T’s HP 210 G1**, an 11.6-inch Haswell notebook with a Core i3-4010U and Intel HD Graphics 4400. **macOS Ventura 13.7.8 (22H730) is the working, post-patch baseline.** Software Update offered Sonoma 14.8.9; the offer is documented, but a successful Sonoma boot with this EFI is not.
+**A personal project by [MedoX71T](https://github.com/MedoX71T).** I run **macOS Ventura 13.7.8 (22H730)** on my HP 210 G1 with **OpenCore 1.0.8**. This is the EFI from that patched installation: an 11.6-inch Haswell notebook with an Intel Core i3-4010U, Intel HD Graphics 4400 and 8 GB of RAM.
 
-[Prepare a test USB](docs/first-boot.md) · [Hardware and patch record](docs/hardware.md) · [Sonoma checklist](docs/sonoma.md)
+[Prepare a test USB](docs/first-boot.md) · [Hardware and patch record](docs/hardware.md) · [Verify the EFI](RELEASE_CHECKSUMS.md)
 
-## Which macOS version should I use this EFI for?
+## My Ventura desktop
 
-| macOS | Status on this HP 210 G1 | What’s in this checkout |
+![Full Ventura desktop on MedoX71T’s HP 210 G1, with About This Mac showing macOS Ventura 13.7.8](docs/assets/Ventura.png)
+
+[Open the original screenshot at 1366 × 768](docs/assets/Ventura.png). “MacBook Air” in About This Mac is the configured `MacBookAir8,1` identity; the physical laptop is an HP 210 G1.
+
+## Which EFI should I use?
+
+| macOS | Status on this HP 210 G1 | Files |
 | --- | --- | --- |
-| **Ventura 13.7.8** | In use after patching, per the maintainer. Not a fresh-install or every-feature certification. | [Active EFI template](EFI), [file hashes](manifests/ventura-sha256.txt) |
-| **Sonoma 14.8.9** | Upgrade offered. No completed install, cold boot or graphics test recorded for this baseline. | [Test plan](docs/sonoma.md); **no Sonoma EFI** |
-| **Monterey 12.7.6** | Historical configuration, not retested during this update. | [Legacy EFI](macos%20Monterey%2012.7.6); not in the Ventura download |
-
-## What the laptop actually shows
-
-| Running Ventura | Offered Sonoma update |
-| --- | --- |
-| ![About This Mac shows an Intel Core i3, HD Graphics 4400, 8 GB of memory and Ventura 13.7.8](docs/assets/ventura-13-7-8.png) | ![Software Update offers macOS Sonoma 14.8.9 with an Upgrade Now button](docs/assets/sonoma-update-offer.png) |
-
-“MacBook Air” in About This Mac is the configured SMBIOS identity, not the physical model. The screenshots are cropped; private fields are omitted. The second screenshot shows **availability**, not the outcome of an upgrade.
+| **Ventura 13.7.8** | My working installation after patching. This does not certify a fresh installation or every peripheral. | [Active EFI template](EFI) · [SHA-256 manifest](manifests/ventura-sha256.txt) |
+| **Monterey 12.7.6** | Historical configuration, not retested during this update. | [Legacy EFI](macos%20Monterey%2012.7.6), separate from the Ventura download |
 
 ## Before copying anything
 
 1. Keep your working EFI, a boot-tested recovery USB and a separate data backup. **Leave the internal EFI alone for the first test.**
-2. Start from the [USB setup guide](docs/first-boot.md). The public file is [`config.example.plist`](EFI/OC/config.example.plist), not a boot-ready `config.plist`. Personalize a copy on your test USB. Never share your serial, MLB, UUID or ROM.
-3. Verify the checkout from its root with `python3 scripts/efi.py verify`. The [checksum guide](RELEASE_CHECKSUMS.md) covers packaging and checking downloads. These checks read files; they neither run OpenCore nor install patches.
+2. Follow the [USB setup guide](docs/first-boot.md). The public file is [`config.example.plist`](EFI/OC/config.example.plist). Personalize a copy on your test USB with your own serial, MLB, UUID and ROM. Do not share these values.
+3. Run `python3 scripts/efi.py verify` from the repository root. The [checksum guide](RELEASE_CHECKSUMS.md) also covers checking a downloaded ZIP. These checks read files; they do not run OpenCore or install patches.
 
 ## What is preserved?
 
-The Ventura snapshot retains the maintainer’s ACPI tables, framebuffer properties, USB map, kext order and picker resources. The public template changes only the four machine-identity values; the boot binaries were not updated or mixed with the retired Sonoma pack. An EFI alone does **not** reproduce patches already applied to macOS itself.
+The public template preserves my ACPI tables, framebuffer properties, USB map, kext order and picker resources. Only four machine-identity fields differ from my private config. The boot binaries are unchanged. The [patch record](docs/hardware.md) documents what was already applied to the running OS; those system-volume patches are not installed by copying this EFI.
 
-[Compatibility data (JSON)](docs/compatibility.json) · [Documentation index for tools](docs/llms.txt) · [Changelog](CHANGELOG.md) · [Report a result](CONTRIBUTING.md) · [Publishing notes](docs/publishing.md)
+[Compatibility data (JSON)](docs/compatibility.json) · [Documentation index](docs/llms.txt) · [Changelog](CHANGELOG.md) · [Report a result](CONTRIBUTING.md) · [Publishing notes](docs/publishing.md)
 
-Maintained by [MedoX71T](https://github.com/MedoX71T). For the underlying bootloader, see [Acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) and the [Dortania Haswell laptop guide](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/haswell.html). [Project license](LICENSE) · [Third-party credits and terms](THIRD-PARTY.md). Independent project; not affiliated with Apple or HP.
+**Project owner: [MedoX71T](https://github.com/MedoX71T).** Bootloader: [Acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg). Hardware guidance: [Dortania’s Haswell laptop guide](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/haswell.html). [Project license](LICENSE) · [Third-party credits and terms](THIRD-PARTY.md). Independent project; not affiliated with Apple or HP.

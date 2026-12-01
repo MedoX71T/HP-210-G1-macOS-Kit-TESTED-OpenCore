@@ -1,6 +1,6 @@
 # Upstream components and licensing
 
-The repository’s [MIT license](LICENSE) covers original project material, not the operating system or every binary in `EFI/`. The Ventura snapshot preserves the maintainer’s supplied files; a matching checksum establishes byte identity, not authorship, redistribution rights or upstream endorsement. The kit contains no macOS installer or Apple system-volume patch payloads.
+The repository’s [MIT license](LICENSE) covers original project material, not the operating system or every binary in `EFI/`. The Ventura snapshot preserves the files supplied by MedoX71T; a matching checksum establishes byte identity, not authorship, redistribution rights or upstream endorsement. The kit contains no macOS installer or Apple system-volume patch payloads.
 
 | Components in this EFI | Project or reference |
 | --- | --- |

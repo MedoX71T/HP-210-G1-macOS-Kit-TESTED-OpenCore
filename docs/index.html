@@ -2,42 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HP 210 G1 Hackintosh: Ventura EFI and Sonoma field notes</title>
-  <meta name="description" content="OpenCore 1.0.8 on the HP 210 G1 with Intel HD 4400: patched Ventura 13.7.8, the Sonoma 14.8.9 upgrade offer, and a USB-first recovery checklist.">
+  <title>HP 210 G1 Hackintosh: Ventura 13.7.8 EFI by MedoX71T</title>
+  <meta name="author" content="MedoX71T">
+  <meta name="description" content="MedoX71T’s HP 210 G1 running macOS Ventura 13.7.8 with OpenCore 1.0.8. See the original desktop screenshot, hardware record and USB test guide.">
   <link rel="canonical" href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore">
-  <meta property="og:type" content="website"><meta property="og:title" content="HP 210 G1 · OpenCore Field Notes">
-  <meta property="og:description" content="What boots on this Haswell notebook, what Software Update offered, and how to test without replacing a working EFI.">
+  <meta property="og:type" content="website"><meta property="og:title" content="HP 210 G1 · OpenCore Field Notes by MedoX71T">
+  <meta property="og:description" content="One HP 210 G1 running Ventura 13.7.8: the EFI, the original desktop screenshot and a USB-first setup guide.">
   <meta property="og:image" content="https://raw.githubusercontent.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore/main/docs/assets/social-preview.png">
-  <meta property="og:image:alt" content="HP 210 G1 OpenCore Field Notes cover"><meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:alt" content="MedoX71T’s HP 210 G1 OpenCore Field Notes cover for Ventura 13.7.8"><meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/field-mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/field-notes.css">
   <link rel="alternate" type="application/json" href="compatibility.json" title="Compatibility record">
 </head>
 <body>
   <a href="#main" class="skip">Skip to field notes</a>
   <div class="page">
-    <header><a class="signature" href="#main"><img width="32" height="32" alt="" src="assets/field-mark.svg">OpenCore Field Notes</a><nav aria-label="Field notes"><a href="#status">Compatibility</a><a href="#usb">USB test</a><a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore">GitHub <span aria-hidden="true">↗</span></a></nav></header>
+    <header><a class="signature" href="#main"><img width="32" height="32" alt="" src="assets/field-mark.svg">OpenCore Field Notes</a><nav aria-label="Field notes"><a href="#desktop">Desktop</a><a href="#status">Compatibility</a><a href="#usb">USB test</a><a href="https://github.com/MedoX71T/HP-210-G1-macOS-Kit-TESTED-OpenCore">GitHub <span aria-hidden="true">↗</span></a></nav></header>
     <main id="main">
       <section class="intro" aria-labelledby="title">
-        <div><p class="label"><span class="mark"></span> Notebook file / Haswell</p>
-          <h1 id="title">OpenCore on the <br><em>HP 210 G1.</em></h1>
-          <p class="lead">A Hackintosh field record for one 11.6-inch notebook. The maintainer runs patched <strong>Ventura 13.7.8</strong>. Sonoma was offered, not boot-tested.</p>
-          <a class="button" href="#usb">Prepare a test USB <span aria-hidden="true">↓</span></a>
+        <div><p class="label"><span class="mark"></span> A personal project by MedoX71T</p>
+          <h1 id="title">OpenCore on my <br><em>HP 210 G1.</em></h1>
+          <p class="lead">I run patched <strong>macOS Ventura 13.7.8</strong> on this 11.6-inch Haswell notebook. Here’s my desktop and the EFI configuration behind it.</p>
+          <a class="button" href="#desktop">See the full desktop <span aria-hidden="true">↓</span></a>
         </div>
-        <figure class="plate"><div class="plate-head"><b>FIG. 01</b><span>RUNNING SYSTEM</span></div><a href="assets/ventura-13-7-8.png" aria-label="Open the Ventura About This Mac screenshot"><img src="assets/ventura-13-7-8.png" width="311" height="318" alt="About This Mac shows a Core i3, Intel HD Graphics 4400, 8 GB of memory and macOS Ventura 13.7.8."></a><figcaption>Ventura desktop · private fields omitted</figcaption></figure>
+        <aside class="spec" aria-label="Notebook record"><p class="index">Notebook record / 210 G1</p><dl><div><dt>System</dt><dd>Ventura 13.7.8 · 22H730</dd></div><div><dt>Bootloader</dt><dd>OpenCore 1.0.8 · X64</dd></div><div><dt>Processor</dt><dd>Intel Core i3-4010U</dd></div><div><dt>Graphics</dt><dd>Intel HD Graphics 4400</dd></div><div><dt>Memory</dt><dd>8 GB DDR3</dd></div></dl></aside>
       </section>
-      <section id="status" class="block" aria-labelledby="status-title"><div class="section-title"><span class="index">01 / STATUS</span><h2 id="status-title">Which macOS version?</h2></div>
-        <dl class="ledger">
-          <div><dt>Ventura <small>13.7.8</small></dt><dd><b class="baseline">Working baseline</b><span>Build 22H730, in use after patching. The downloadable template omits machine identities.</span></dd></div>
-          <div><dt>Sonoma <small>14.8.9</small></dt><dd><b class="target">Upgrade offered</b><span>No completed boot recorded with this EFI. No Sonoma package is included.</span></dd></div>
-          <div><dt>Monterey <small>12.7.6</small></dt><dd><b>Historical</b><span>Separate legacy configuration. Not retested or included in the Ventura package.</span></dd></div>
-        </dl>
+      <section id="desktop" class="block" aria-labelledby="desktop-title"><div class="section-title"><span class="index">01 / DESKTOP</span><h2 id="desktop-title">My Ventura desktop.</h2></div>
+        <figure class="desktop"><a href="assets/Ventura.png" aria-label="Open MedoX71T’s original 1366 by 768 Ventura screenshot"><img src="assets/Ventura.png" width="1366" height="768" alt="Full Ventura desktop on MedoX71T’s HP 210 G1, including the About This Mac window."></a><figcaption><b>FIG. 01</b> &nbsp; Ventura 13.7.8 on my HP 210 G1 · <a href="assets/Ventura.png">Open original PNG, 1366 × 768</a></figcaption></figure>
+        <p class="note">“MacBook Air” is the configured SMBIOS identity. The physical machine is the HP 210 G1 shown in the notebook record.</p>
       </section>
-      <section class="evidence block" aria-labelledby="evidence-title"><div><span class="index">02 / EVIDENCE</span><h2 id="evidence-title">An offer is not a boot.</h2><p>Software Update lists Sonoma 14.8.9 and an “Upgrade Now” button. That is the full extent of the Sonoma evidence for this build.</p><p>For a compatibility report, record the installed OS build, a cold boot, graphics acceleration, networking and sleep/wake. A screenshot of an installer cannot answer those questions.</p></div>
-        <figure class="offer"><a href="assets/sonoma-update-offer.png" aria-label="Open the Sonoma Software Update screenshot"><img src="assets/sonoma-update-offer.png" width="455" height="185" alt="Software Update offers macOS Sonoma 14.8.9; the Upgrade Now button is still available."></a><figcaption><b>FIG. 02</b> &nbsp; Software Update on Ventura</figcaption></figure>
+      <section id="status" class="block" aria-labelledby="status-title"><div class="section-title"><span class="index">02 / STATUS</span><h2 id="status-title">Which macOS version?</h2></div>
+        <dl class="ledger"><div><dt>Ventura <small>13.7.8</small></dt><dd><b class="baseline">Working baseline</b><span>Build 22H730 on my patched installation. The public EFI template omits machine identities.</span></dd></div><div><dt>Monterey <small>12.7.6</small></dt><dd><b>Historical</b><span>Separate legacy configuration. Not retested or included in the Ventura package.</span></dd></div></dl>
       </section>
       <section id="usb" class="block" aria-labelledby="usb-title"><div class="section-title"><span class="index">03 / PROCEDURE</span><h2 id="usb-title">Keep the working EFI.</h2></div>
-        <ol class="steps"><li><strong>Prove you can get back.</strong> Back up your data and boot Ventura once from a known-good recovery USB. Keep that USB unchanged.</li><li><strong>Personalize a second USB.</strong> Put the complete <code>EFI/</code> at the root of its EFI partition. Copy <code>OC/config.example.plist</code> to <code>OC/config.plist</code> inside that EFI, and fill in your own serial, MLB, UUID and ROM. Never publish them.</li><li><strong>Test Ventura before Sonoma.</strong> Validate the candidate config with the matching OpenCore tool, select the USB from the one-time boot menu and try the existing Ventura system. Reserve a separate disk for the Sonoma trial.</li></ol>
-        <p class="note">Intel Core i3-4010U · Intel HD Graphics 4400 · 8 GB DDR3. “MacBook Air” in the screenshot is the SMBIOS profile, not the physical laptop model.</p>
+        <ol class="steps"><li><strong>Prove you can get back.</strong> Back up your data and boot Ventura once from a known-good recovery USB. Keep that USB unchanged.</li><li><strong>Personalize a second USB.</strong> Put the complete <code>EFI/</code> at the root of its EFI partition. Copy <code>OC/config.example.plist</code> to <code>OC/config.plist</code> inside that EFI and fill in your own serial, MLB, UUID and ROM. Never publish them.</li><li><strong>Test the USB before changing the internal EFI.</strong> Check the private config with OpenCore 1.0.8’s validator. Select the USB in the one-time firmware boot menu and boot the existing Ventura system.</li></ol>
       </section>
     </main>
     <footer><span>Field notes by <a href="https://github.com/MedoX71T">MedoX71T</a></span><span><a href="compatibility.json">Compatibility JSON</a> · <a href="llms.txt">Source index</a></span></footer>

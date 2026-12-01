@@ -3,8 +3,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
-- Rebased the active template on the maintainer’s patched Ventura 13.7.8 EFI. Boot binaries and tuning are preserved; public templates omit machine identities. Monterey remains historical.
-- Retired the separate Sonoma 14.8 payload. Software Update offered Sonoma 14.8.9, but this baseline has no confirmed Sonoma boot. Added separate evidence images and a USB-first test/rollback guide.
+- Rebased the active template on MedoX71T’s patched Ventura 13.7.8 EFI. Boot binaries and tuning are preserved; public templates omit machine identities. Monterey remains historical.
+- Added MedoX71T’s full 1366 × 768 Ventura desktop screenshot and a USB-first setup and recovery guide.
 - Replaced generic release packaging and raw diagnostic collection with an exact file manifest, privacy checks and a Ventura-only template archive.
 - Small README SEO improvements: added Table of Contents, CONTRIBUTING, ISSUE templates, diagnostics script, and release checksums automation. *(Earlier unreleased work; the collection and packaging tools are superseded above.)*
 
@@ -16,7 +16,7 @@ All notable changes to this project will be documented in this file.
 - Updated ACPI patches and consolidated SSDTs for more consistent sleep/hibernation behavior.
 
 ## [v3.0] - 2025-07-22
-- Added Sonoma compatibility testing and initial EFI layout for macOS Sonoma (experimental). Improved trackpad and PS2 controller support.
+- Improved trackpad and PS2 controller support.
 - Audio layout refinements and microphone fixes for recording.
 
 ## [v2.0] - 2025-03-10
